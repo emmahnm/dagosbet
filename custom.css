@@ -1,0 +1,19 @@
+.app-ltr-rj3k2i > :nth-child(1) {
+    order: 3;
+}
+
+.app-ltr-rj3k2i > :nth-child(2) {
+    order: 1;
+}
+
+.app-ltr-rj3k2i > :nth-child(3) {
+    order: 2;
+}
+
+.app-ltr-rj3k2i > :nth-child(4) {
+    order: 4;
+}
+
+.app-ltr-rj3k2i > :nth-child(5) {
+    order: 5;
+}
