@@ -1,19 +1,20 @@
-.app-ltr-rj3k2i > :nth-child(1) {
-    order: 3;
+/* ORDER */
+[data-mj="bottom-nav"] .app-ltr-r8br1w .app-ltr-rj3k2i > a:nth-of-type(1) {
+    order: 3 !important;
 }
 
-.app-ltr-rj3k2i > :nth-child(2) {
-    order: 1;
+[data-mj="bottom-nav"] .app-ltr-r8br1w .app-ltr-rj3k2i > a:nth-of-type(2) {
+    order: 2 !important;
 }
 
-.app-ltr-rj3k2i > :nth-child(3) {
-    order: 2;
+[data-mj="bottom-nav"] .app-ltr-r8br1w .app-ltr-rj3k2i > a:nth-of-type(3) {
+    order: 1 !important;
 }
 
-.app-ltr-rj3k2i > :nth-child(4) {
-    order: 4;
+[data-mj="bottom-nav"] .app-ltr-r8br1w .app-ltr-rj3k2i > a:nth-of-type(4) {
+    order: 4 !important;
 }
 
-.app-ltr-rj3k2i > :nth-child(5) {
-    order: 5;
+[data-mj="bottom-nav"] .app-ltr-r8br1w .app-ltr-rj3k2i > a:nth-of-type(5) {
+    order: 5 !important;
 }
